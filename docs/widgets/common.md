@@ -4,6 +4,9 @@ Functionality provided and required for all widgets.
 
 ## Visibility and Input
 
+For interactive widgets drawn on a Pygame surface, such as `Button` and
+`Toggle`, you can control visibility and input separately.
+
 | Method | Effect |
 | --- | --- |
 | `widget.hide()` | Stop drawing the widget and ignore user input. |
